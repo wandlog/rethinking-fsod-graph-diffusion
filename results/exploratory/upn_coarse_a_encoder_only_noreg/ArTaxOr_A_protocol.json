@@ -1,0 +1,1 @@
+{"domain":"ArTaxOr","encoder":"coarse_A_80_20","decoder":"native_coarse","nms":0.8,"top":100,"encoder_top":900,"precision":"FP32","batch_size":1,"support":"ArTaxOr_geo_support.pt"}

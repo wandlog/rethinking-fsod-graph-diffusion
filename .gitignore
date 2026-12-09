@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large checkpoints / datasets / archives (keep repo lightweight)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.zip

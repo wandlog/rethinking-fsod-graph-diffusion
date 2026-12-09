@@ -1,0 +1,78 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "scope": "synchronized per-image score postprocessing; shared features, SAM masks and cosine excluded",
+  "results": {
+    "NEU-DET": {
+      "beta_05": {
+        "n": 12,
+        "median_ms": 0.048619695007801056,
+        "peak_incremental_MiB": 0.00146484375
+      },
+      "graph": {
+        "n": 12,
+        "median_ms": 10.440773330628872,
+        "peak_incremental_MiB": 0.8662109375
+      }
+    },
+    "UODD": {
+      "beta_05": {
+        "n": 12,
+        "median_ms": 0.051944516599178314,
+        "peak_incremental_MiB": 0.00146484375
+      },
+      "graph": {
+        "n": 12,
+        "median_ms": 7.853453978896141,
+        "peak_incremental_MiB": 0.8828125
+      }
+    },
+    "ArTaxOr": {
+      "beta_05": {
+        "n": 12,
+        "median_ms": 0.0497354194521904,
+        "peak_incremental_MiB": 0.00146484375
+      },
+      "graph": {
+        "n": 12,
+        "median_ms": 7.979697547852993,
+        "peak_incremental_MiB": 0.87158203125
+      }
+    },
+    "clipart1k": {
+      "beta_05": {
+        "n": 12,
+        "median_ms": 0.04886835813522339,
+        "peak_incremental_MiB": 0.00146484375
+      },
+      "graph": {
+        "n": 12,
+        "median_ms": 10.63916552811861,
+        "peak_incremental_MiB": 0.81640625
+      }
+    },
+    "FISH": {
+      "beta_05": {
+        "n": 12,
+        "median_ms": 0.04932563751935959,
+        "peak_incremental_MiB": 0.00146484375
+      },
+      "graph": {
+        "n": 12,
+        "median_ms": 5.058093927800655,
+        "peak_incremental_MiB": 0.88623046875
+      }
+    },
+    "DIOR": {
+      "beta_05": {
+        "n": 12,
+        "median_ms": 0.04929397255182266,
+        "peak_incremental_MiB": 0.00146484375
+      },
+      "graph": {
+        "n": 12,
+        "median_ms": 9.439360350370407,
+        "peak_incremental_MiB": 0.8173828125
+      }
+    }
+  }
+}
